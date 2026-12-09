@@ -47,6 +47,8 @@ konflux:
   cachi2:
     lockfile:
       cross_arch: true
+      rpms:
+        - patch
 okd:
   content:
     source:
